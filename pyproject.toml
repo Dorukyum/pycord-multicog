@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pycord-multicog"
+version = "2.1.2"
+description = "A pycord extension that allows splitting command groups into multiple cogs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE.txt"]
+authors = [{ name = "Dorukyum" }]
+keywords = ["Pycord"]
+dependencies = ["py-cord>=2.5.0"]
+classifiers = [
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+]
+
+[project.urls]
+Source = "https://github.com/Dorukyum/pycord-multicog"
+
+[tool.setuptools]
+packages = ["pycord.multicog"]
